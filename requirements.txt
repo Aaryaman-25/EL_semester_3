@@ -1,0 +1,7 @@
+# Use Python 3.10, 3.11 or 3.12
+mediapipe==0.10.21        # newer versions removed the Holistic API this project uses
+numpy<2                   # mediapipe 0.10.21 needs numpy 1.x
+opencv-python==4.10.0.84  # last OpenCV that works with numpy 1.x
+torch
+scikit-learn
+pandas
