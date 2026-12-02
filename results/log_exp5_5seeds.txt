@@ -1,0 +1,27 @@
+725 clips, 19 signs, feature size 269
+  learner : 4 signers ['L1', 'L2', 'L3', 'L4']  (380 clips)
+  deaf    : 7 signers ['D10', 'D11', 'D12', 'D13', 'D14', 'D15', 'D16']  (345 clips)
+  NOTE: 2 clips were longer than 150 frames and were cut.
+
+Experiment 5: feature sets
+  [exp1] bilstm seed 0 done
+  [exp1] bilstm seed 1 done
+  [exp1] bilstm seed 2 done
+  [exp1] bilstm seed 3 done
+  [exp1] bilstm seed 4 done
+  [exp1] bilstm seed 0 done
+  [exp1] bilstm seed 1 done
+  [exp1] bilstm seed 2 done
+  [exp1] bilstm seed 3 done
+  [exp1] bilstm seed 4 done
+  [exp1] bilstm seed 0 done
+  [exp1] bilstm seed 1 done
+  [exp1] bilstm seed 2 done
+  [exp1] bilstm seed 3 done
+  [exp1] bilstm seed 4 done
+       features  model  new_learner_acc  new_learner_sd  deaf_acc  deaf_sd  fluency_gap  fluency_gap_sd
+          hands bilstm            0.904           0.021     0.183    0.203        0.721           0.222
+     hands_face bilstm            0.690           0.032     0.136    0.085        0.554           0.085
+hands_face_pose bilstm            0.669           0.072     0.122    0.078        0.547           0.097
+
+Results saved in /Users/aaryamantiwari/Desktop/isl_fluency/results

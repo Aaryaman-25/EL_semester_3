@@ -1,0 +1,35 @@
+725 clips, 19 signs, feature size 269
+  learner : 4 signers ['L1', 'L2', 'L3', 'L4']  (380 clips)
+  deaf    : 7 signers ['D10', 'D11', 'D12', 'D13', 'D14', 'D15', 'D16']  (345 clips)
+  NOTE: 2 clips were longer than 150 frames and were cut.
+  [exp0] bilstm seed 0 done
+  [exp0] bilstm seed 1 done
+  [exp0] bilstm seed 2 done
+  [exp0] forest seed 0 done
+  [exp0] forest seed 1 done
+  [exp0] forest seed 2 done
+
+Chance level = 5.3% (19 signs)
+
+Summary (accuracy on each group of test signers):
+      condition  model test_group  accuracy  accuracy_sd
+deaf_to_learner bilstm    learner     0.318        0.022
+deaf_to_learner forest    learner     0.446        0.013
+  leave_one_out bilstm       deaf     0.665        0.152
+  leave_one_out bilstm    learner     0.818        0.016
+  leave_one_out forest       deaf     0.810        0.021
+  leave_one_out forest    learner     0.856        0.005
+
+Per signer (leave-one-signer-out):
+test_signer      D10   D11   D12   D13   D14   D15  D16    L1    L2    L3    L4
+model  group                                                                   
+bilstm deaf     0.05  0.92  1.00  0.44  0.42  0.83  1.0   NaN   NaN   NaN   NaN
+       learner   NaN   NaN   NaN   NaN   NaN   NaN  NaN  0.74  0.89  0.87  0.77
+forest deaf     0.08  0.92  0.67  1.00  1.00  1.00  1.0   NaN   NaN   NaN   NaN
+       learner   NaN   NaN   NaN   NaN   NaN   NaN  NaN  0.81  0.93  0.93  0.76
+
+How to read this:
+  leave_one_out / deaf high   -> Deaf videos ARE recognisable once Deaf signers are in training
+  deaf_to_learner low         -> the groups differ in both directions
+
+Saved results/exp0_summary.csv, results/exp0_per_signer.csv, results/exp0_predictions.csv

@@ -31,7 +31,7 @@ INCLUDE_SIGNER_OFFSET = 10
 
 # ---- Video / sequence settings ----
 TARGET_FPS = 30          # every video is brought to 30 fps (60 fps videos keep every 2nd frame)
-MAX_FRAMES = 90          # 30 fps x 3 s, as in your notes. Clips are padded or trimmed, never stretched.
+MAX_FRAMES = 150          # 30 fps x 3 s, as in your notes. Clips are padded or trimmed, never stretched.
 
 # ---- Signer groups ----
 # Signer IDs start with L (hearing learner) or D (Deaf signer): L1, L2, ..., D1, D2, ...

@@ -1,0 +1,43 @@
+Signs (19): alright, good-morning, good-night, hello, how-are-you, i, monday, month, pleased, sunday, thank-you, they, time, today, tomorrow, we, week, year, you
+Training: 630 sign clips from ['D10', 'D11', 'D12', 'D13', 'D14', 'D15', 'D16', 'L1', 'L3', 'L4'], 34 'nothing' clips
+Testing:  95 sign clips from ['L2']  (never seen in training)
+
+Training for 30 rounds...
+  round 1/30: loss 2.005
+  round 2/30: loss 1.387
+  round 3/30: loss 0.960
+  round 4/30: loss 0.686
+  round 5/30: loss 0.585
+  round 6/30: loss 0.445
+  round 7/30: loss 0.347
+  round 8/30: loss 0.300
+  round 9/30: loss 0.223
+  round 10/30: loss 0.239
+  round 11/30: loss 0.199
+  round 12/30: loss 0.186
+  round 13/30: loss 0.130
+  round 14/30: loss 0.133
+  round 15/30: loss 0.126
+  round 16/30: loss 0.094
+  round 17/30: loss 0.109
+  round 18/30: loss 0.101
+  round 19/30: loss 0.092
+  round 20/30: loss 0.084
+  round 21/30: loss 0.083
+  round 22/30: loss 0.125
+  round 23/30: loss 0.160
+  round 24/30: loss 0.174
+  round 25/30: loss 0.111
+  round 26/30: loss 0.105
+  round 27/30: loss 0.079
+  round 28/30: loss 0.071
+  round 29/30: loss 0.070
+  round 30/30: loss 0.057
+
+Results (WER: lower is better; accuracy: higher is better)
+                         test  items   WER  frame_accuracy  accuracy
+practice sentences (stitched)    200 0.323           0.731       NaN
+                 single signs     95   NaN             NaN     0.747
+
+Saved /Users/aaryamantiwari/Desktop/isl_fluency/models/continuous_without_L2.pt
+Run it:  python live_continuous.py --model models/continuous_without_L2.pt

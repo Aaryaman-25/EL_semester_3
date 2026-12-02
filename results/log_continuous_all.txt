@@ -1,0 +1,43 @@
+Signs (19): alright, good-morning, good-night, hello, how-are-you, i, monday, month, pleased, sunday, thank-you, they, time, today, tomorrow, we, week, year, you
+Training: 628 sign clips from ['D10', 'D11', 'D12', 'D13', 'D14', 'D15', 'D16', 'L1', 'L2', 'L3', 'L4'], 49 'nothing' clips
+Testing:  97 sign clips from ['D10', 'D13', 'D15', 'L1', 'L2', 'L3', 'L4']  (held-back clips; same people as training)
+
+Training for 30 rounds...
+  round 1/30: loss 2.270
+  round 2/30: loss 1.502
+  round 3/30: loss 0.961
+  round 4/30: loss 0.759
+  round 5/30: loss 0.595
+  round 6/30: loss 0.418
+  round 7/30: loss 0.342
+  round 8/30: loss 0.258
+  round 9/30: loss 0.237
+  round 10/30: loss 0.225
+  round 11/30: loss 0.168
+  round 12/30: loss 0.142
+  round 13/30: loss 0.147
+  round 14/30: loss 0.120
+  round 15/30: loss 0.126
+  round 16/30: loss 0.150
+  round 17/30: loss 0.146
+  round 18/30: loss 0.090
+  round 19/30: loss 0.087
+  round 20/30: loss 0.078
+  round 21/30: loss 0.063
+  round 22/30: loss 0.058
+  round 23/30: loss 0.062
+  round 24/30: loss 0.053
+  round 25/30: loss 0.057
+  round 26/30: loss 0.054
+  round 27/30: loss 0.045
+  round 28/30: loss 0.070
+  round 29/30: loss 0.054
+  round 30/30: loss 0.055
+
+Results (WER: lower is better; accuracy: higher is better)
+                         test  items  WER  frame_accuracy  accuracy
+practice sentences (stitched)    200 0.11           0.913       NaN
+                 single signs     97  NaN             NaN     0.907
+
+Saved /Users/aaryamantiwari/Desktop/isl_fluency/models/continuous.pt
+Run it:  python live_continuous.py --model models/continuous.pt

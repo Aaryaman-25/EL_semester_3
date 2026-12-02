@@ -1,0 +1,26 @@
+        sign   group  clips  hands_found  face_overlap  seconds  core_frames  correct                                      read_as
+     alright learner      5         1.00          0.00     2.02         58.8      1.0                                             
+good-morning learner      5         1.00          0.25     3.71        107.0      0.0    good-night x4, good-morning good-night x1
+  good-night learner      5         0.89          0.16     4.39        103.8      0.8                     good-night good-night x1
+       hello learner      5         1.00          0.74     2.65         76.8      0.2                          good-night x3, - x1
+ how-are-you learner      5         1.00          0.00     4.48        132.8      1.0                                             
+           i learner      5         1.00          0.00     2.09         60.4      1.0                                             
+      monday learner      5         1.00          0.00     3.18         92.8      1.0                                             
+       month learner      5         1.00          0.00     2.45         70.6      1.0                                             
+     pleased learner      5         1.00          0.08     2.21         63.0      1.0                                             
+      sunday learner      5         0.99          0.89     3.49        101.6      1.0                                             
+   thank-you learner      5         0.99          0.01     2.67         78.0      1.0                                             
+        they learner      5         1.00          0.84     4.43        130.6      0.0 they hello x3, they hello hello x1, hello x1
+        time learner      5         1.00          0.00     2.66         72.0      0.8                                         - x1
+       today learner      5         1.00          0.00     2.56         75.2      0.4                                         - x3
+    tomorrow learner      5         0.99          0.00     2.03         59.0      1.0                                             
+          we learner      5         1.00          0.00     3.85        113.2      0.8                             good-night we x1
+        week learner      5         1.00          0.00     3.63        105.8      1.0                                             
+        year learner      5         1.00          0.00     4.03        115.8      1.0                                             
+         you learner      5         1.00          0.00     1.98         56.8      0.2                              sunday x2, - x2
+
+How to read this:
+  hands_found below ~0.85 -> MediaPipe loses the hands: improve light, avoid covering the face,
+                             wear a top that contrasts with your skin
+  core_frames below ~10   -> a very short sign: try --min-run 4 in live_continuous.py
+  correct low but tracking fine -> the model mixes it up: record more clips of it (see read_as)

@@ -1,0 +1,6 @@
+usage: run_experiments.py [-h] [--exp {1,4,5,all}]
+                          [--models {bilstm,forest} [{bilstm,forest} ...]]
+                          [--features {hands,hands_face,hands_face_pose}]
+                          [--seeds SEEDS [SEEDS ...]] [--ks KS [KS ...]]
+                          [--speed-aug] [--epochs EPOCHS] [--quick]
+run_experiments.py: error: argument --exp: invalid choice: '0' (choose from 1, 4, 5, all)

@@ -1,0 +1,7 @@
+condition,model,test_group,accuracy,accuracy_sd
+deaf_to_learner,bilstm,learner,0.3,
+deaf_to_learner,forest,learner,0.45526315789473687,
+leave_one_out,bilstm,deaf,0.5141093474426808,
+leave_one_out,bilstm,learner,0.8368421052631578,
+leave_one_out,forest,deaf,0.8214285714285714,
+leave_one_out,forest,learner,0.8578947368421053,
